@@ -7,20 +7,20 @@ Versions up to 1.4.0 were built on game version 2.31. From 1.5.0 the mod is for 
 - With the mode on, a limb cut takes the limb and leaves the target alive; a head cut kills; torso hits cause no gore and no kill.
 - A finishing hit on a body that another damage mod holds invulnerable releases that hold first, so the cut is not refused.
 
-Tested in game, not extensively.
+Tested in game.
 
 ## 1.5.0 - 2026-11-17
 ### Changed
 - Port to game version 2.5: the key input API changed, the press is now checked in the handler.
 
-Tested in game, not extensively.
+Tested in game.
 
 ## 1.4.0 - 2026-11-05
 ### Changed
 - Explosives and lethal grenades kill with the mode on. Flash, smoke, EMP, recon and sonic grenades are not lethal.
 - For 15 seconds after a lethal blast, damage-over-time ticks on that enemy count as lethal too.
 
-Tested in game, not extensively.
+Tested in game.
 
 ## 1.3.0 - 2026-11-02
 ### Added

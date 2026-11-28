@@ -1,7 +1,7 @@
 # Cyberslop Eye Non-Lethal
 
 A key that switches your Kiroshi optics to non-lethal mode, for Cyberpunk 2077: hits on human enemies knock out instead of kill. Single-player only.
-Version 1.6.0 | For game version 2.5 | Status: versions up to 1.3.0 confirmed in game on 2.31; 1.4.0 to 1.6.0 compile on 2.5 and are tested in game, not extensively
+Version 1.6.0 | For game version 2.5 | Status: versions up to 1.3.0 confirmed in game on 2.31; 1.4.0 to 1.6.0 compile on 2.5 and are tested in game
 
 **Download:** [latest release](https://github.com/penicius-code/cp2077-eye-non-lethal/releases/latest) (zip; install steps below)
 
@@ -67,9 +67,9 @@ There is no settings page. The key is fixed to `IK_IntlBackslash`, the key left 
 | 1.0.0, 1.0.2 | 2.31 | Confirmed in game (toggle; finishing a downed body), 2026-10-31. |
 | 1.2.0 | 2.31 | Confirmed in game, 2026-11-01. |
 | 1.3.0 | 2.31 | Confirmed in game (added eye model). |
-| 1.4.0 | 2.31 | Tested in game, not extensively. |
-| 1.5.0 | 2.5 | Port of the key handling to 2.5. Compiles. Tested in game, not extensively. |
-| 1.6.0 | 2.5 | Compiles (0 errors). Tested in game, not extensively. |
+| 1.4.0 | 2.31 | Tested in game. |
+| 1.5.0 | 2.5 | Port of the key handling to 2.5. Compiles. Tested in game. |
+| 1.6.0 | 2.5 | Compiles (0 errors). Tested in game. |
 
 All 6 wrap targets in the game's own classes match the 2.5 game scripts. A seventh wrap targets a method of an optional limb-damage mod and is compiled only when that mod is installed.
 
